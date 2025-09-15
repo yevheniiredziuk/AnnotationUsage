@@ -10,7 +10,7 @@ public class ArrayUtils {
     @MethodInfo(
             name = "findMax",
             returnType = "int",
-            description = "Finds the largest element in an array"
+            description = "Finds the largest element in the array"
     )
     public int findMax(int[] array) {
         int max = array[0];
